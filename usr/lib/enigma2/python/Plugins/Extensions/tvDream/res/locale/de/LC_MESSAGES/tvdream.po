@@ -32,7 +32,7 @@ msgstr "Wählen"
 
 #: plugin.py:208 plugin.py:1325
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 #: plugin.py:259
 #, python-format

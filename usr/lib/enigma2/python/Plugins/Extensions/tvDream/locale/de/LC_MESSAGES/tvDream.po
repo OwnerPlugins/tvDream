@@ -27,19 +27,19 @@ msgid "Do you want to install update ( %s ) now?"
 msgstr "Möchten Sie das Update ( %s ) jetzt installieren?"
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Getting the list, please wait ..."
-msgstr "Bitte warten Sie, um die Liste zu erhalten ..."
+msgstr "die Liste bekommen , bitte warten ..."
 
 msgid "Nothing ... Retry"
 msgstr "Nichts ... Wiederholen Sie den Versuch"
 
 msgid "Play"
-msgstr "Spielen"
+msgstr "Play"
 
 msgid "Please select ..."
-msgstr "Bitte wählen Sie ..."
+msgstr "Bitte auswählen ..."
 
 msgid "Select"
 msgstr "Wählen"
