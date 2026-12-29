@@ -755,24 +755,6 @@ class tvCanal(Screen):
                 if PY3:
                     content2 = six.ensure_str(content2)
                 print("getVideos2 content2 =", content2)
-                '''
-                # if "youtube" in url.lower():
-                    # print("In youtube url =", content2)
-                    # from Plugins.Extensions.tvDream.youtube_dl import YoutubeDL
-                    # ydl_opts = {'format': 'best'}
-                    #
-                    # ydl_opts = {'format': 'bestaudio/best'}
-                    #
-                    # ydl = YoutubeDL(ydl_opts)
-                    # ydl.add_default_info_extractors()
-                    # result = ydl.extract_info(url, download=False)
-                    # # print ("mediaset result =", result)
-                    # url = result["url"]
-                    # # print ("mediaset final url =", url)
-                    # print('YoutubeDL name: ', name)
-                    # print('YoutubeDL url: ', url)
-                    # self.session.open(Playstream2, name, url)
-                '''
                 if '.m3u8' in content2:
                     print('content .m3u8')
                     n1 = content2.find(".m3u8")
@@ -943,21 +925,6 @@ class tvCanal(Screen):
                 match2 = re.compile(regexcat2, re.DOTALL).findall(content2)
                 url = match2[0]
                 self.session.open(Playstream2, name, url)
-
-            # elif "youtube" in url.lower():
-                # print("In youtube url =", content2)
-                # from Plugins.Extensions.tvDream.youtube_dl import YoutubeDL
-                # ydl_opts = {'format': 'best'}
-                # '''
-                # ydl_opts = {'format': 'bestaudio/best'}
-                # '''
-                # ydl = YoutubeDL(ydl_opts)
-                # ydl.add_default_info_extractors()
-                # result = ydl.extract_info(url, download=False)
-                # # print ("mediaset result =", result)
-                # url = result["url"]
-                # # print ("mediaset final url =", url)
-                # self.session.open(Playstream2, name, url)
             return
 
         except BaseException:
@@ -1254,21 +1221,6 @@ class tvNew(Screen):
                 n2 = content2.rfind("http", 0, n1)
                 url = content2[n2:(n1 + 5)]
                 self.session.open(Playstream2, name, url)
-
-            # elif "youtube" in url.lower():
-                # print("In youtube url =", content2)
-                # from Plugins.Extensions.tvDream.youtube_dl import YoutubeDL
-                # ydl_opts = {'format': 'best'}
-                # '''
-                # ydl_opts = {'format': 'bestaudio/best'}
-                # '''
-                # ydl = YoutubeDL(ydl_opts)
-                # ydl.add_default_info_extractors()
-                # result = ydl.extract_info(url, download=False)
-                # # print ("mediaset result =", result)
-                # url = result["url"]
-                # # print ("mediaset final url =", url)
-                # self.session.open(Playstream2, name, url)
 
             elif 'source src="' in content2:
                 print('content .mp4')
