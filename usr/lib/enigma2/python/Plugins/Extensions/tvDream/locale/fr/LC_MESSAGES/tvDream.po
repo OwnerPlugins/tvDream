@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Bravo! Vous disposez déjà de la dernière version..."
@@ -27,7 +27,7 @@ msgid "Do you want to install update ( %s ) now?"
 msgstr "Voulez-vous installer la mise à jour ( %s ) maintenant ?"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Getting the list, please wait ..."
 msgstr "Obtenir la liste, veuillez patienter..."
@@ -36,7 +36,7 @@ msgid "Nothing ... Retry"
 msgstr "Rien... Réessayez"
 
 msgid "Play"
-msgstr "Jouer"
+msgstr "Lire"
 
 msgid "Please select ..."
 msgstr "Veuillez sélectionner..."

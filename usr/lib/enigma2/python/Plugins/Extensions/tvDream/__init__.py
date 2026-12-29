@@ -7,7 +7,7 @@ import gettext
 import os
 
 PluginLanguageDomain = 'tvDream'
-PluginLanguagePath = 'Extensions/tvDream/res/locale'
+PluginLanguagePath = 'Extensions/tvDream/locale'
 __version__ = "1.4"
 
 isDreamOS = False
