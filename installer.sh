@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.3'
-changelog='\nAdd Live Upgrade\nFix screen'
+version='1.4'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/tvDream-install
 FILEPATH=/tmp/tvDream-main.tar.gz
