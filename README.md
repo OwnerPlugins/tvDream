@@ -1,6 +1,6 @@
 <h1 align="center">📺 Tv Dream .net</h1>
 
-[![Version](https://img.shields.io/badge/Version-1.4-blue.svg)](https://github.com/Belfagor2005/tvDream)
+[![Version](https://img.shields.io/badge/Version-1.5-blue.svg)](https://github.com/Belfagor2005/tvDream)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 [![Python](https://img.shields.io/badge/Python-2.7%2B-blue.svg)](https://www.python.org)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)

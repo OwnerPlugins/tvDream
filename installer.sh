@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.4'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='1.5'
+changelog='- Fixed: the plugin did not start (missing file)\n- Removing the plugin now removes its folder too'
 
 TMPPATH=/tmp/tvDream-install
 FILEPATH=/tmp/tvDream-main.tar.gz

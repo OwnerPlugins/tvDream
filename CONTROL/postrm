@@ -1,0 +1,18 @@
+#!/bin/sh
+# An update removes the old package too: the folder then holds the new files
+case "$1" in
+    upgrade|failed-upgrade|abort-*|disappear) exit 0 ;;
+esac
+
+EXTDIR="/usr/lib/enigma2/python/Plugins/Extensions/tvDream"
+
+# Files made while running (__pycache__) kept the folder there
+if [ -d "$EXTDIR" ]; then
+    rm -rf "$EXTDIR"
+fi
+
+echo "****************************************"
+echo "*   tvDream removed                    *"
+echo "*   Please restart Enigma2             *"
+echo "****************************************"
+exit 0
