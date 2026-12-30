@@ -8,7 +8,7 @@ import os
 
 PluginLanguageDomain = 'tvDream'
 PluginLanguagePath = 'Extensions/tvDream/locale'
-__version__ = "1.4"
+__version__ = "1.5"
 
 isDreamOS = False
 if os.path.exists("/var/lib/dpkg/status"):
